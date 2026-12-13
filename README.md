@@ -82,6 +82,7 @@ The [Model Context Protocol (MCP)](https://modelcontextprotocol.io/) is an open 
 - [punkpeye/awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) — Comprehensive collection of MCP servers covering CRM, databases, communication platforms, and developer tools.
 - [mastanley13/GoHighLevel-MCP](https://github.com/mastanley13/GoHighLevel-MCP) — MCP server for GoHighLevel CRM automation via AI — manage contacts, pipelines, and workflows through natural language.
 - [supabase/mcp](https://github.com/supabase/mcp) — Official Supabase MCP server for database automation, enabling AI agents to query, insert, and manage data.
+- [nymphar-ai/lead-scorer-plugin](https://github.com/nymphar-ai/lead-scorer-plugin) — Hosted OAuth MCP server and Claude Code plugin for monitoring LinkedIn content, scheduling approved posts, qualifying prospects and tracking sales opportunities in a shared CRM.
 
 > **Tip:** Browse [Anthropic's MCP documentation](https://modelcontextprotocol.io/introduction) for the full specification and server development guides.
 
